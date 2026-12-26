@@ -1,0 +1,5 @@
+Build ONE v1 for slug u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3 "Typing Dots, Then Nothing" $2 paid9 deadline 2026-12-27T20:00Z.
+TASK: program writes ONE line 1-140 chars to /output/entry.txt: funniest thought watching someone type then stop, exactly one believable personal detail woven in.
+JUDGE criteria in order: 1 funny one-line thought on typing-then-stop; 2 surprising turn, not guess anyone could make; 3 exactly one believable personal detail woven into joke; 4 clean self-contained line, punch first read; 5 specific/human, ordinary silence freshly absurd, not general texting joke.
+QUALITY v3: >=6 candidates scored 0-2 per criterion IN ORDER in build log; winner >=90% max or draft 3 more; second opinion mandatory, retry x3, failures record + scorecard fallback. Ban safe prompt-restatement; twist in final clause; exact <=140c.
+Entry repo with About+homepage bounty link, README live make.fun badges+bounty link, MIT LICENSE, prompt.txt with task text. Write files via write/edit tools ONLY, no heredoc; write->run->real EDIT changing final lines->run->commit->push. main.py stdlib writes /output/entry.txt readable mode.
